@@ -1,0 +1,22 @@
+#onetrust-consent-sdk,
+#CybotCookiebotDialog,
+#qc-cmp2-container,
+.qc-cmp2-container,
+.cli-bar-container,
+#cookie-law-info-bar,
+.moove_gdpr_cookie_info_bar,
+.gdpr-banner,
+.cookie-consent-banner,
+#cookie-banner,
+.cookie-banner,
+.cc-banner,
+.cookies-banner,
+#gdpr-banner,
+#cookie-notice,
+.cookie-notice,
+#consent-banner,
+.hp-cookie-banner,
+#acceptcookie,
+.eupopup-container {
+  display: none !important;
+}
